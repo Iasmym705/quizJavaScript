@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="quiz">
+            <h1>Quiz Interativo</h1>
+
+            <div id="status">
+                <div id="q-number">Questão 1 / 1</div>
+                <div id="score-display">Pontuação: 0</div>
+            </div>
+
+            <div id="progress-wrap">
+                <div id="progress-bar">
+                    <div id="progress-fill" style="width:0%"></div>
+                </div>
+            </div>
+
+            <div id="timer">01:00</div>
+            <div id="timer-bar">
+                <div id="timer-bar-fill" style="width:100%"></div>
+            </div>
+
+            <div id="question"></div>
+            <div id="choices"></div>
+
+            <div id="feedback" class="hide"></div>
+
+            <button id="submit">Confirmar Resposta</button>
+        </div>
+
+        <div id="results" class="hide">
+            <h2>Resultados</h2>
+            <p>Sua pontuação: <span id="score"></span></p>
+            <div id="stats" class="stats-grid"></div>
+            <div id="details"></div>
+            <button id="restart">Recomeçar Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
